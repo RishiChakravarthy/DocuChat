@@ -1,0 +1,6 @@
+streamlit
+pypdf
+chromadb
+tokenizers<1
+groq
+python-dotenv
